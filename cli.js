@@ -16,7 +16,8 @@ program
     .description(
         'Generate optimization configuration based on given page URLs.'
     )
-    .requiredOption('--home-url <url>', 'CMS page URL.')
+    .requiredOption('--home-url <url>', 'Home page URL.')
+    .requiredOption('--cms-url <url>', 'CMS page URL.')
     .requiredOption('--category-url <url>', 'Category page URL.')
     .requiredOption('--product-url <url>', 'Product page URL.')
     .option('--search-url <url>', 'Search page URL.')
@@ -42,7 +43,7 @@ program
     .option(
         '-c, --config <path>',
         'Configuration file path.',
-        'magepack.config.js'
+        'bundles.config.js'
     )
     .option('-g, --glob <path>', 'Glob pattern of themes to bundle.')
     .option('-d, --debug', 'Enable logging of debugging information.')
