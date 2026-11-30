@@ -1,28 +1,4 @@
 {
-    "_from": "ma-magepack",
-    "_id": "ma-magepack@2.4.9",
-    "_inBundle": false,
-    "_integrity": "sha512-GddQEn5hRaQLBEt+VyEPcKPkDtAl2bMeRJVcwSjiYXDa/rKVUyTb8kDjrDeF3zBFeb2lxEcqXajhIaNJHPMbNA==",
-    "_location": "/ma-magepack",
-    "_phantomChildren": {},
-    "_requested": {
-        "type": "tag",
-        "registry": true,
-        "raw": "ma-magepack",
-        "name": "ma-magepack",
-        "escapedName": "ma-magepack",
-        "rawSpec": "",
-        "saveSpec": null,
-        "fetchSpec": "latest"
-    },
-    "_requiredBy": [
-        "#USER",
-        "/"
-    ],
-    "_resolved": "https://registry.npmjs.org/ma-magepack/-/ma-magepack-2.4.6.tgz",
-    "_shasum": "007728a409720ee579de6d3d125146cefa935144",
-    "_spec": "ma-magepack",
-    "_where": "/root",
     "author": {
         "name": "mageassist"
     },
@@ -46,7 +22,6 @@
         "lodash.merge": "^4.6.2",
         "terser": "^4.6.7"
     },
-    "deprecated": false,
     "description": "**Version 2.0.0 of Magepack released, with greater performance results and easier usage!**",
     "devDependencies": {
         "eslint": "^6.8.0",
@@ -75,6 +50,16 @@
             "ecmaVersion": 8
         }
     },
+    "files": [
+        "cli.js",
+        "index.js",
+        "lib/",
+        "!lib/**/*.test.js",
+        "!lib/**/__snapshots__/",
+        "LICENSE.md",
+        "README.md",
+        "CHANGELOG.md"
+    ],
     "homepage": "https://github.com/unimaster/magepack#readme",
     "husky": {
         "hooks": {
@@ -109,5 +94,5 @@
     "scripts": {
         "test": "jest"
     },
-    "version": "2.4.10"
+    "version": "2.5.0"
 }
