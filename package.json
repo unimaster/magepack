@@ -93,6 +93,7 @@
         "url": "git+https://github.com/unimaster/magepack.git"
     },
     "scripts": {
+        "prepack": "node scripts/prune-shrinkwrap.js --check",
         "test": "jest"
     },
     "version": "2.5.0"
