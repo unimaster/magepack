@@ -24,9 +24,12 @@ program
     // .option('-u, --auth-username <user>', 'Basic authentication username.')
     // .option('-p, --auth-password <password>', 'Basic authentication password.')
     .option('-d, --debug', 'Enable logging of debugging information.')
-    .option('-h, --headless', 'Don\'t use headless.', false)
+    .option('-h, --headless', "Don't use headless.", false)
     .option('-e, --excl-mods <items>', 'Exclude modules.')
-    .option('-l, --load-ext <items>', 'Load external urls including text (comma separated).')
+    .option(
+        '-l, --load-ext <items>',
+        'Load external urls including text (comma separated).'
+    )
     .option(
         '-c, --config <path>',
         'Configuration file path.',
@@ -38,7 +41,12 @@ program
             logger.level = 5;
         }
 
-        require('./lib/generate')(config).catch(logger.error);
+        // A failed generation must fail the command (exit code 1), otherwise a
+        // deploy goes on as if the configuration had been written.
+        require('./lib/generate')(config).catch((err) => {
+            logger.error(err);
+            process.exitCode = 1;
+        });
     });
 
 program
