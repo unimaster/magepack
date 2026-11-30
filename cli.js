@@ -65,7 +65,11 @@ program
             logger.level = 5;
         }
 
-        require('./lib/bundle')(config).catch(logger.error);
+        // Same as generate: a failed bundling must fail the command.
+        require('./lib/bundle')(config).catch((err) => {
+            logger.error(err);
+            process.exitCode = 1;
+        });
     });
 
 program.parse(process.argv);
