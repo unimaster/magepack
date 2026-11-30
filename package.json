@@ -58,7 +58,8 @@
         "!lib/**/__snapshots__/",
         "LICENSE.md",
         "README.md",
-        "CHANGELOG.md"
+        "CHANGELOG.md",
+        "npm-shrinkwrap.json"
     ],
     "homepage": "https://github.com/unimaster/magepack#readme",
     "husky": {
