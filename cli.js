@@ -35,6 +35,15 @@ program
         'Configuration file path.',
         'magepack.config.js'
     )
+    .option(
+        '--checkout-modules <items>',
+        'Modules the checkout bundle must contain, besides the core payment step (comma separated).'
+    )
+    .option(
+        '--allow-smaller',
+        'Write the configuration even if checkout lost more than 5% of the modules of the previous one.',
+        false
+    )
     .action((config) => {
         logger.level = 3;
         if (config.debug) {
