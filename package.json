@@ -20,7 +20,7 @@
         "jsesc": "^3.0.1",
         "lodash.clone": "^4.5.0",
         "lodash.merge": "^4.6.2",
-        "terser": "^4.6.7"
+        "terser": "5.51.2"
     },
     "description": "**Version 2.0.0 of Magepack released, with greater performance results and easier usage!**",
     "devDependencies": {
